@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoHouse - Inmobiliaria de Vehículos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+  <header class="header">
+    <h1>AutoNacho</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#vehiculos">Vehículos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Sobre Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle">🌓</button>
+      <button id="loginBtn">Iniciar sesión</button>
+    </div>
+  </header>
+
+  <section id="inicio" class="banner">
+    <img src="fondo.webp" alt="Portada AutoHouse">
+    <div class="banner-text">
+      <h2>Tu próximo vehículo te espera</h2>
+      <p>Compra, vende o financia con confianza</p>
+    </div>
+  </section>
+
+  <section id="vehiculos" class="vehiculos">
+    <h2>Vehículos disponibles</h2>
+    <div class="filters">
+      <select id="filterType">
+        <option value="all">Todos</option>
+        <option value="auto">Autos</option>
+        <option value="moto">Motos</option>
+        <option value="camioneta">Camionetas</option>
+      </select>
+      <input type="number" id="filterYear" placeholder="Año mínimo">
+      <button id="applyFilters">Aplicar filtros</button>
+    </div>
+
+    <div id="carsGrid" class="grid">
+      <div class="card" data-type="auto" data-year="2020">
+        <img src="ford focus.jpg" alt="Auto 1">
+        <h3>Ford Focus</h3>
+        <p>Año: 2020</p>
+        <p>Precio: $12.000</p>
+        <button onclick="viewDetails('Ford Focus', 2020, '$12.000')">Ver detalles</button>
+      </div>
+
+
+      <div class="card" data-type="auto" data-year="2020">
+        <img src="goltrend 2020.jpg" alt="Auto 2">
+        <h3>Gol Trend</h3>
+        <p>Año: 2020</p>
+        <p>Precio: $12.000</p>
+        <button onclick="viewDetails('Gol Trend', 2020, '$16.000')">Ver detalles</button>
+      </div>
+
+      <div class="card" data-type="moto" data-year="2022">
+        <img src="yamaha-mt-03-2023.jpg" alt="Moto 1">
+        <h3>Yamaha MT-03</h3>
+        <p>Año: 2022</p>
+        <p>Precio: $7.500</p>
+        <button onclick="viewDetails('Yamaha MT-03', 2022, '$7.500')">Ver detalles</button>
+      </div>
+
+    
+      <div class="card" data-type="moto" data-year="2024">
+        <img src="duke 390 2024.jpg" alt="Moto 2">
+        <h3>Duke 390</h3>
+        <p>Año: 2024</p>
+        <p>Precio: $36.000</p>
+        <button onclick="viewDetails('Duke 390', 2024, '$36.000')">Ver detalles</button>
+      </div>
+
+      <div class="card" data-type="camioneta" data-year="2019">
+        <img src="toyota.webp" alt="Camioneta 1">
+        <h3>Toyota Hilux</h3>
+        <p>Año: 2019</p>
+        <p>Precio: $25.000</p>
+        <button onclick="viewDetails('Toyota Hilux', 2019, '$25.000')">Ver detalles</button>
+      </div>
+
+
+      <div class="card" data-type="camioneta" data-year="2025">
+        <img src="ram2025pa.webp" alt="Camioneta">
+        <h3>Ram</h3>
+        <p>Año: 2025</p>
+        <p>Precio: $67.000</p>
+        <button onclick="viewDetails('Ram', 2025, '$67.000')">Ver detalles</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="servicios">
+    <h2>Servicios</h2>
+    <ul>
+      <li>🚗 Compra y venta de vehículos</li>
+      <li>💰 Financiamiento flexible</li>
+      <li>📄 Asesoría personalizada</li>
+      <li>🌐 Transacciones online seguras</li>
+    </ul>
+  </section>
+
+ <section id="reseñas" class="reseñas">
+  <h2>Opiniones de Nuestros Clientes</h2>
+  <p class="subtitulo">La satisfacción de quienes confiaron en AutoHouse nos impulsa a seguir mejorando cada día.</p>
+
+  <div class="reseñas-contenedor">
+    <div class="reseña">
+      <img src="pancha1.jpg" alt="Cliente 1">
+      <h3>María López</h3>
+      <p class="comentario">“Excelente atención y acompañamiento en todo el proceso de compra. Me entregaron el auto impecable y a tiempo.”</p>
+      <div class="estrellas">★★★★★</div>
+    </div>
+
+    <div class="reseña">
+      <img src="pancho2.avif" alt="Cliente 2">
+      <h3>Carlos Fernández</h3>
+      <p class="comentario">“Muy recomendable. Pude financiar mi vehículo sin problemas y el trato fue súper profesional.”</p>
+      <div class="estrellas">★★★★☆</div>
+    </div>
+
+    <div class="reseña">
+      <img src="pancha3.jpg" alt="Cliente 3">
+      <h3>Lucía Pérez</h3>
+      <p class="comentario">“La mejor experiencia. El equipo de AutoHouse me asesoró y me ayudó a elegir justo el auto que necesitaba.”</p>
+      <div class="estrellas">★★★★★</div>
+    </div>
+  </div>
+</section>
+
+
+
+  <section id="nosotros" class="nosotros">
+    <div class="nosotros-contenido">
+    <div class="texto">
+      <h3>Pasión por los motores, compromiso con vos</h3>
+      <p>
+        En <strong>AutoHouse</strong> creemos que cada vehículo cuenta una historia.  
+        Desde 2015, conectamos personas con el auto, moto o camioneta ideal, 
+        ofreciendo un servicio integral que combina experiencia, confianza y tecnología.
+      </p>
+
+      <p>
+        Somos mucho más que una concesionaria: somos tu aliado en el camino.  
+        Te acompañamos desde la elección hasta la entrega, asegurando una experiencia 
+        segura, rápida y transparente.
+      </p>
+
+      <div class="valores">
+        <div>
+          <h4>🚀 Misión</h4>
+          <p>Brindar soluciones inteligentes para que cada persona encuentre su vehículo ideal sin complicaciones.</p>
+        </div>
+        <div>
+          <h4>💎 Valores</h4>
+          <ul>
+            <li>Confianza y transparencia</li>
+            <li>Pasión por la innovación</li>
+            <li>Compromiso con el cliente</li>
+            <li>Excelencia en el servicio</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="imagenes">
+      <img src="equipo3.jpeg" alt="Equipo AutoHouse">
+      <img src="fondo.webp" alt="Local de AutoHouse">
+      <img src="equipo trabajo.jpeg" alt="Equipo trabajando">
+    </div>
+  </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <div class="info">
+      <p>📍 Av. Principal 123, Ciudad</p>
+      <p>📞 +54 9 11 5555-5555</p>
+      <p>
+        <a href="https://wa.me/5491155674343" target="_blank">WhatsApp</a> |
+        <a href="https://www.facebook.com/AutoHouse" target="_blank">Facebook</a> |
+        <a href=""https://www.instagram.com/auto_ba" target="_blank">Instagram</a>
+      </p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3287.950741392746!2d-58.72107602463021!3d-34.50413305224505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bca2b7626a31f5%3A0xde7082da1582deb0!2sPerla%20Inmobiliaria!5e0!3m2!1ses-419!2sar!4v1762481131471!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <section id="qr" class="qr-section">
+  <h2>Accedé desde tu Celular</h2>
+  <p>Escaneá el siguiente código QR y visitá nuestra página desde tu teléfono o tablet.</p>
+  
+  <div class="qr-container">
+    <img src="images/qr.png" alt="Código QR AutoHouse">
+  </div>
+
+  <p class="nota">Compatible con todos los dispositivos móviles 📱</p>
+</section>
+
+
+  <footer>
+    <p>© 2025 AutoHouse. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Modal de login/registro -->
+  <div id="authModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h2 id="modalTitle">Iniciar sesión</h2>
+      <form id="authForm">
+        <div id="loginFields">
+          <input type="email" id="loginEmail" placeholder="Correo electrónico" required>
+          <input type="password" id="loginPass" placeholder="Contraseña" required>
+          <button type="submit">Ingresar</button>
+          <p>¿No tenés cuenta? <a href="#" id="showRegister">Registrate</a></p>
+        </div>
+
+        <div id="registerFields" class="hidden">
+          <input type="text" id="regName" placeholder="Nombre completo">
+          <input type="email" id="regEmail" placeholder="Correo electrónico" required>
+          <input type="password" id="regPass" placeholder="Contraseña" required>
+          <button type="button" id="registerBtn">Registrarse</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="node.js"></script>
+</body>
+</html>

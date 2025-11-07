@@ -1,0 +1,750 @@
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+body.light {
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h2 {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 2em;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #1e1e1e;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header nav a {
+  margin: 0 10px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header nav a:hover {
+  color: #00bcd4;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.actions button {
+  background: #00bcd4;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  background: #0097a7;
+}
+
+/* ==========================
+   BANNER
+========================== */
+
+.banner {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+.banner-text h2 {
+  font-size: 2.5em;
+}
+
+/* ==========================
+   VEHÍCULOS
+========================== */
+
+.vehiculos {
+  padding: 50px 20px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select,
+.filters button {
+  padding: 8px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background: #1e1e1e;
+  color: white;
+}
+
+.filters button {
+  background: #00bcd4;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card button {
+  margin: 10px;
+  padding: 8px 12px;
+  background: #00bcd4;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.card button:hover {
+  background: #0097a7;
+}
+
+/* ==========================
+   SERVICIOS
+========================== */
+
+.servicios {
+  padding: 50px 20px;
+  background: #181818;
+}
+
+.servicios ul {
+  list-style: none;
+  max-width: 600px;
+  margin: auto;
+}
+
+.servicios li {
+  padding: 10px 0;
+  font-size: 1.2em;
+}
+
+/* ==========================
+   NUEVO ESTILO — SOBRE NOSOTROS
+========================== */
+
+.nosotros {
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #181818, #101010);
+  color: #f5f5f5;
+}
+
+.nosotros h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.2em;
+  color: #00bcd4;
+}
+
+.nosotros-contenido {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.nosotros .texto {
+  flex: 1 1 450px;
+  line-height: 1.6;
+  font-size: 1.1em;
+}
+
+.nosotros .texto h3 {
+  font-size: 1.8em;
+  color: #00bcd4;
+  margin-bottom: 15px;
+}
+
+.nosotros .texto p {
+  margin-bottom: 15px;
+  color: #eaeaea;
+}
+
+.nosotros .valores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.nosotros .valores div {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.nosotros .valores div:hover {
+  transform: scale(1.05);
+  background: #00bcd4;
+  color: #fff;
+}
+
+.nosotros .valores h4 {
+  margin-bottom: 10px;
+}
+
+.nosotros .valores ul {
+  list-style: none;
+}
+
+.nosotros .valores li::before {
+  content: "✔ ";
+  color: #00bcd4;
+}
+
+.nosotros .imagenes {
+  flex: 1 1 400px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.nosotros .imagenes img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.nosotros .imagenes img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+@media (max-width: 768px) {
+  .nosotros-contenido {
+    flex-direction: column;
+  }
+
+  .nosotros .imagenes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ==========================
+   CONTACTO
+========================== */
+
+.contacto {
+  padding: 50px 20px;
+  background: #181818;
+}
+
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+
+.contacto input,
+.contacto textarea,
+.contacto button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #1e1e1e;
+  color: white;
+}
+
+.contacto button {
+  background: #00bcd4;
+  cursor: pointer;
+}
+
+.contacto button:hover {
+  background: #0097a7;
+}
+
+.contacto .info {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.contacto iframe {
+  width: 100%;
+  height: 250px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f0f0f;
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+/* ==========================
+   MODAL LOGIN/REGISTRO
+========================== */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal[aria-hidden="false"] {
+  display: flex;
+}
+
+.modal-content {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  color: white;
+  position: relative;
+}
+
+#closeModal {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ==========================
+   MODO CLARO
+========================== */
+
+body.light .header {
+  background: #e0e0e0;
+  color: #000;
+}
+
+body.light .card {
+  background: #fff;
+  color: #000;
+}
+
+body.light .modal-content {
+  background: #fff;
+  color: #000;
+}
+
+body.light .contacto,
+body.light .servicios {
+  background: #f0f0f0;
+  color: #000;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .nosotros .equipo img {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* ==========================
+   ESTILO MEJORADO LOGIN/REGISTRO
+========================== */
+
+.modal-content {
+  background: linear-gradient(145deg, #1a1a1a, #222);
+  padding: 30px 25px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.modal-content h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00bcd4;
+}
+
+.modal-content input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #111;
+  color: #f1f1f1;
+  transition: 0.3s;
+}
+
+.modal-content input:focus {
+  border-color: #00bcd4;
+  outline: none;
+  background: #181818;
+}
+
+.modal-content button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.modal-content button:hover {
+  background: #0097a7;
+}
+
+.modal-content p {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9em;
+}
+
+.modal-content a {
+  color: #00bcd4;
+}
+
+#closeModal {
+  font-size: 1.3em;
+  color: #888;
+  transition: 0.3s;
+}
+
+#closeModal:hover {
+  color: #00bcd4;
+}
+
+/* ==========================
+   RESEÑAS / TESTIMONIOS
+========================== */
+
+.reseñas {
+  padding: 60px 20px;
+  background: #121212;
+  color: #f5f5f5;
+  text-align: center;
+}
+
+.reseñas h2 {
+  font-size: 2.2em;
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.reseñas .subtitulo {
+  color: #ccc;
+  margin-bottom: 40px;
+  font-size: 1.1em;
+}
+
+.reseñas-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.reseña {
+  background: #1e1e1e;
+  border-radius: 15px;
+  padding: 25px 20px;
+  width: 300px;
+  transition: transform 0.4s, box-shadow 0.4s;
+  text-align: center;
+}
+
+.reseña:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 5px 15px rgba(0, 188, 212, 0.3);
+}
+
+.reseña img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #00bcd4;
+}
+
+.reseña h3 {
+  font-size: 1.3em;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.reseña .comentario {
+  font-style: italic;
+  color: #dcdcdc;
+  font-size: 0.95em;
+  margin-bottom: 10px;
+}
+
+.reseña .estrellas {
+  color: #ffcc00;
+  font-size: 1.2em;
+}
+
+@media (max-width: 768px) {
+  .reseñas-contenedor {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ==========================
+   AJUSTES RESPONSIVE EXTRA
+========================== */
+
+@media (max-width: 992px) {
+  header nav ul {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .vehiculos {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  .nosotros-contenido,
+  .reseñas-contenedor {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nosotros .imagenes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  .banner {
+    height: 40vh;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .servicios {
+    grid-template-columns: 1fr;
+  }
+
+  .contacto form {
+    width: 90%;
+  }
+
+  footer {
+    text-align: center;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1, h2 {
+    font-size: 1.6em;
+  }
+
+  .vehiculo-card {
+    width: 90%;
+  }
+
+  .reseña {
+    width: 90%;
+  }
+
+  .nosotros .imagenes {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================
+   SECCIÓN QR PARA CELULARES
+========================== */
+
+.qr-section {
+  background: #101010;
+  color: #f5f5f5;
+  text-align: center;
+  padding: 60px 20px;
+  border-top: 2px solid #00bcd4;
+}
+
+.qr-section h2 {
+  font-size: 2.2em;
+  color: #00bcd4;
+  margin-bottom: 15px;
+}
+
+.qr-section p {
+  color: #ccc;
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+.qr-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.qr-container img {
+  width: 200px;
+  height: 200px;
+  border: 3px solid #00bcd4;
+  border-radius: 12px;
+  padding: 10px;
+  background: #1a1a1a;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.qr-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 188, 212, 0.4);
+}
+
+.qr-section .nota {
+  font-size: 0.95em;
+  color: #aaa;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .qr-container img {
+    width: 160px;
+    height: 160px;
+  }
+}
+
